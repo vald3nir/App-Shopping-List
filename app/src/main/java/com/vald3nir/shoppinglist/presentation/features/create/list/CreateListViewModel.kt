@@ -40,7 +40,7 @@ internal class CreateListViewModel @Inject constructor(
                 query = query.trim().lowercase()
             )
         }.onStart {
-            notifyState(BaseUiState.LoadingState(true))
+            notifyState(BaseUiState.LoadingState)
         }.onEach {
             if (it.items.isEmpty()) {
                 notifyState(BaseUiState.EmptyState)
@@ -65,7 +65,7 @@ internal class CreateListViewModel @Inject constructor(
     fun saveShoppingList(listId: String?, listName: String) {
         safeLaunch(
             action = {
-                notifyState(BaseUiState.LoadingState(true))
+                notifyState(BaseUiState.LoadingState)
                 appRepository.closeListEditing(listId = listId, title = listName)
             },
             onSuccessEvent = {

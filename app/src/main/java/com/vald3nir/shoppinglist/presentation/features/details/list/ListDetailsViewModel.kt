@@ -65,7 +65,7 @@ internal class ListDetailsViewModel @Inject constructor(
                 query = query.trim().lowercase()
             )
         }.onStart {
-            notifyState(BaseUiState.LoadingState(true))
+            notifyState(BaseUiState.LoadingState)
         }.onEach {
             notifyState(BaseUiState.ShowState())
         }.stateIn(

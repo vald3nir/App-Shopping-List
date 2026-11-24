@@ -43,45 +43,7 @@ O app segue uma arquitetura baseada em **MVVM** e princípios de **Clean Code**:
 
 ## 📁 Estrutura de pastas e arquivos
 
-```text
-AppShoppingList/
-├─ app/
-│  ├─ build.gradle.kts
-│  ├─ google-services.json
-│  ├─ proguard-rules.pro
-│  └─ src/
-│     ├─ main/
-│     │  ├─ AndroidManifest.xml
-│     │  ├─ java/com/vald3nir/shoppinglist/
-│     │  │  ├─ core/{analytics,sync}/
-│     │  │  ├─ domain/{dto,enums,mapper,providers}/
-│     │  │  ├─ presentation/{components,features,main}/
-│     │  │  └─ repository/{api,database,di,impls,usecases}/
-│     │  ├─ res/
-│     │  │  ├─ drawable/
-│     │  │  ├─ mipmap-*/
-│     │  │  └─ values/
-│     │  ├─ assets/
-│     │  ├─ dev/res/values/
-│     │  └─ prod/res/values/
-│     └─ ...
-├─ toolkit/
-│  ├─ build-logic/
-│  ├─ core/
-│  ├─ designsystem/
-│  └─ libs/
-│     ├─ auth/
-│     ├─ camera/
-│     └─ servicelocation/
-├─ gradle/
-│  └─ libs.versions.toml
-├─ build.gradle.kts
-├─ settings.gradle.kts
-├─ gradle.properties
-├─ gradlew
-├─ gradlew.bat
-└─ README.md
-```
+[![Architecture diagram](https://gitdiagram.com/diagram-badge.svg)](https://gitdiagram.com/vald3nir/app-shopping-list?utm_source=readme&utm_medium=badge)
 
 ## 📲 Baixe na Play Store
 

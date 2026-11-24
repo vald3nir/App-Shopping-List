@@ -24,7 +24,7 @@ internal class ProfileViewModel @Inject constructor(
 
     val userDataFlow: StateFlow<AuthenticatedUserDTO> = authenticatedUserRepository.loadAuthenticatedUser()
         .onStart {
-            notifyState(BaseUiState.LoadingState())
+            notifyState(BaseUiState.LoadingState)
         }.onEach {
             notifyState(BaseUiState.ShowState())
         }
@@ -37,7 +37,7 @@ internal class ProfileViewModel @Inject constructor(
     fun logout() {
         safeLaunch(
             action = {
-                notifyState(BaseUiState.LoadingState())
+                notifyState(BaseUiState.LoadingState)
                 authenticatedUserRepository.logout()
                 repository.deleteLists()
             },
@@ -50,7 +50,7 @@ internal class ProfileViewModel @Inject constructor(
     fun syncLists() {
         safeLaunch(
             action = {
-                notifyState(BaseUiState.LoadingState())
+                notifyState(BaseUiState.LoadingState)
                 repository.syncLists()
             },
             onSuccessEvent = {

@@ -46,7 +46,7 @@ internal class CreateItemListViewModel @Inject constructor(
                 productNames = productNames
             )
         }.onStart {
-            notifyState(BaseUiState.LoadingState(true))
+            notifyState(BaseUiState.LoadingState)
         }.onEach {
             notifyState(BaseUiState.ShowState())
         }.stateIn(

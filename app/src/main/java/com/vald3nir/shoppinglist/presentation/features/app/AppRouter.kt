@@ -107,6 +107,7 @@ internal fun AppRouter(modifier: Modifier = Modifier, navController: NavHostCont
             appPrivacyPolicyURL = BuildConfig.APP_PRIVACY_POLICY_URL,
             appTermsUseLink = BuildConfig.APP_TERMS_USE_URL,
             webGoogleClientID = BuildConfig.WEB_GOOGLE_CLIENT_ID,
+            onSuccess = { navController.popBackStack() }
         )
 
         composable<AppRoutes.CreateListRoute> {

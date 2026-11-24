@@ -43,7 +43,7 @@ internal class HomeViewModel @Inject constructor(
                 HomeScreenDTO(user = user, lists = shoppingList.filter { it.filter(normalizedQuery) })
             }
         }.onStart {
-            notifyState(BaseUiState.LoadingState(true))
+            notifyState(BaseUiState.LoadingState)
         }.onEach {
             if (it.lists.isNullOrEmpty()) {
                 notifyState(BaseUiState.EmptyState)
