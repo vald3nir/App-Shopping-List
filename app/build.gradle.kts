@@ -15,7 +15,7 @@ plugins {
     alias(libs.plugins.google.firebase.appdistribution)
 }
 
-val parameters = AppEnvironmentParameters.from(envFilePath = "D:\\MEGA\\GitHub\\environments\\app-shopping-list\\param.env")
+val parameters = AppEnvironmentParameters.from(envFilePath = "/home/vald3nir/Documentos/GitHub/environments/app-shopping-list/param.env")
 
 android {
     namespace = "com.vald3nir.shoppinglist"
